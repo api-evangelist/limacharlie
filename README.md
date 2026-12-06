@@ -64,5 +64,154 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LimaCharlie is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+LimaCharlie provides a security infrastructure platform that leverages AI to automate detection, response, and investigation for modern cyber threats. The platform offers capabilities for threat hunting, incident response, security operations automation, and integrates with existing security tools. It serves security engineers, detection engineers, MSSPs, and enterprises, delivering real‑time analytics, automated playbooks, and a unified data lake for comprehensive visibility across endpoints, cloud workloads, and email. LimaCharlie aims to reduce mean time to detection and response while simplifying security operations for organizations of all sizes.
+
+**Areas:** Security · AI · Automation · Threat-Detection · Incident-Response
+
+## LimaCharlie on APIs.io
+
+Everything profiled for LimaCharlie is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/limacharlie/](https://apis.io/providers/limacharlie/)** — or go straight to one of the APIs or properties below.
+
+### APIs (30)
+
+- [LimaCharlie Api Keys API](https://apis.io/apis/limacharlie/limacharlie-api-keys-api/) — Operations related to the management of API Keys.
+- [LimaCharlie Artifacts API](https://apis.io/apis/limacharlie/limacharlie-artifacts-api/) — Operations related to the management of Artifacts.
+- [LimaCharlie Billing API](https://apis.io/apis/limacharlie/limacharlie-billing-api/) — Operations related to the management of Billing.
+- [LimaCharlie Cloud Security API](https://apis.io/apis/limacharlie/limacharlie-cloud-security-api/) — Operations related to the CNAPP cloud-security posture, findings, and security graph.
+- [LimaCharlie Email Security API](https://apis.io/apis/limacharlie/limacharlie-email-security-api/) — Operations related to email security: mailbox coverage, the message index, campaigns, sender profiles, remediation audit, and standalone message analysis.
+- [LimaCharlie Errors API](https://apis.io/apis/limacharlie/limacharlie-errors-api/) — Operations related to the Error logs.
+- [LimaCharlie Exports API](https://apis.io/apis/limacharlie/limacharlie-exports-api/) — Operations related to the exporting of data.
+- [LimaCharlie Extensions API](https://apis.io/apis/limacharlie/limacharlie-extensions-api/) — Operations related to the management of Extensions.
+- [LimaCharlie Feedback API](https://apis.io/apis/limacharlie/limacharlie-feedback-api/) — The Feedback API from LimaCharlie, for feedback.
+- [LimaCharlie General API](https://apis.io/apis/limacharlie/limacharlie-general-api/) — Misc. Operations.
+- [LimaCharlie Groups API](https://apis.io/apis/limacharlie/limacharlie-groups-api/) — Operations related to the management of Groups.
+- [LimaCharlie Hive API](https://apis.io/apis/limacharlie/limacharlie-hive-api/) — Operations related to the configuration hive.
+- [LimaCharlie Installation Keys API](https://apis.io/apis/limacharlie/limacharlie-installation-keys-api/) — Operations related to the management of Installation Keys.
+- [LimaCharlie Jobs API](https://apis.io/apis/limacharlie/limacharlie-jobs-api/) — Operations related to the management of Jobs.
+- [LimaCharlie Model Request API](https://apis.io/apis/limacharlie/limacharlie-model-request-api/) — Operations related to the management of Models.
+- [LimaCharlie Modules API](https://apis.io/apis/limacharlie/limacharlie-modules-api/) — Operations related to the management of sensor versions deployed.
+- [LimaCharlie Organizations API](https://apis.io/apis/limacharlie/limacharlie-organizations-api/) — Operations related to the management of Organizations.
+- [LimaCharlie Outputs API](https://apis.io/apis/limacharlie/limacharlie-outputs-api/) — Operations related to the forwarding of data.
+- [LimaCharlie Partners API](https://apis.io/apis/limacharlie/limacharlie-partners-api/) — Operations related to the management of Partners (MSSP control objects).
+- [LimaCharlie Payload API](https://apis.io/apis/limacharlie/limacharlie-payload-api/) — Operations related to the management of Payloads.
+- [LimaCharlie Pricing API](https://apis.io/apis/limacharlie/limacharlie-pricing-api/) — What LimaCharlie costs: public, per-user and per-organization prices and estimates.
+- [LimaCharlie Resources API](https://apis.io/apis/limacharlie/limacharlie-resources-api/) — Operations related to subscription and updating of Resources.
+- [LimaCharlie Retention API](https://apis.io/apis/limacharlie/limacharlie-retention-api/) — Operations related to data retention, visualization and searching.
+- [LimaCharlie Rules API](https://apis.io/apis/limacharlie/limacharlie-rules-api/) — Operations related to the Detection & Response rules.
+- [LimaCharlie Schema API](https://apis.io/apis/limacharlie/limacharlie-schema-api/) — Operations related to the interaction with Schemas.
+- [LimaCharlie Sensors API](https://apis.io/apis/limacharlie/limacharlie-sensors-api/) — Operations related to the interaction with Sensors.
+- [LimaCharlie Service API](https://apis.io/apis/limacharlie/limacharlie-service-api/) — Operations related to interaction with LimaCharlie Services.
+- [LimaCharlie Tags API](https://apis.io/apis/limacharlie/limacharlie-tags-api/) — Operations related to the tagging of sensors.
+- [LimaCharlie Users API](https://apis.io/apis/limacharlie/limacharlie-users-api/) — Operations related to user and permissions management.
+- [LimaCharlie USP API](https://apis.io/apis/limacharlie/limacharlie-usp-api/) — Operations related to Universal Sensor Protocol adapters.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [LimaCharlie Agentic Access](https://apis.io/agentic-access/limacharlie/limacharlie-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [LimaCharlie API Rules](https://apis.io/rules/limacharlie/limacharlie-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [LimaCharlie Authentication](https://apis.io/security/limacharlie/limacharlie-authentication/)
+- [LimaCharlie Domain Security](https://apis.io/security/limacharlie/limacharlie-domain-security/)
+- [LimaCharlie Trust Center](https://apis.io/security/limacharlie/limacharlie-trust-center/)
+- [LimaCharlie Vulnerability Disclosure](https://apis.io/security/limacharlie/limacharlie-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [LimaCharlie Plans Pricing](https://apis.io/plans/limacharlie/limacharlie-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [LimaCharlie Rate Limits](https://apis.io/rate-limits/limacharlie/limacharlie-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://limacharlie.io/)
+- [Documentation](https://limacharlie.io/platform)
+- [Getting started](https://docs.limacharlie.io/1-getting-started/)
+- [API reference](https://docs.limacharlie.io/9-ai-sessions/api-reference/)
+- [Pricing](https://limacharlie.io/pricing)
+- [Support](https://limacharlie.io/contact)
+- [Blog](https://limacharlie.io/blog)
+- [Terms of service](https://limacharlie.io/terms)
+- [Privacy policy](https://limacharlie.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 62.8** — strong · rubric 0.30.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 54.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 41.0 |
+| Developer ergonomics | 61.2 |
+| Access clarity | 54.9 |
+
+**Agent readiness 39.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/limacharlie/](https://apis.io/providers/limacharlie/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LimaCharlie: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/limacharlie/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
